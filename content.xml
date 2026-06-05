@@ -1,0 +1,1799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260604223452BFXRX5</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260604223452VDBJBG</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SKETCHUP</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Diana Ballesteros y Ingrid Molina</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780630406816</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq0ddayr-udl78q2nm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INICIO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddayr-udl78q2nm</odePageId>
+      <odeBlockId>block-1780321574179-vad0o7vyq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayr-udl78q2nm</odePageId>
+          <odeBlockId>block-1780321574179-vad0o7vyq</odeBlockId>
+          <odeIdeviceId>idevice-1780321574178-3rv2md50s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 91px;">
+<tbody>
+<tr style="height: 91px;">
+<td style="width: 33.3019%; height: 91px;">
+<h4><span style="font-family: 'arial black', sans-serif;"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" width="82" height="82" alt="" style="float: left;" /></span></h4>
+</td>
+<td style="width: 33.3019%; height: 91px;">
+<h4 style="text-align: center;"><span style="font-family: 'arial black', sans-serif;">ESPACIOS INMERSIVOS   </span></h4>
+</td>
+<td style="width: 33.3034%; height: 91px;"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="56" height="56" alt="" style="float: right;" /></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAFn3gKAOTk/hactSre1UeWaPBnWvS0Bfg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><a href="html/prueba-diagnostica.html" title=""><img src="{{context_path}}/content/resources/INICIAR.jpeg" width="275" height="97" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+<p><img src="{{context_path}}/content/resources/111.jpeg" width="776" height="149" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780321574178-3rv2md50s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 91px;\">\n<tbody>\n<tr style=\"height: 91px;\">\n<td style=\"width: 33.3019%; height: 91px;\">\n<h4><span style=\"font-family: 'arial black', sans-serif;\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" width=\"82\" height=\"82\" alt=\"\" style=\"float: left;\" /></span></h4>\n</td>\n<td style=\"width: 33.3019%; height: 91px;\">\n<h4 style=\"text-align: center;\"><span style=\"font-family: 'arial black', sans-serif;\">ESPACIOS INMERSIVOS   </span></h4>\n</td>\n<td style=\"width: 33.3034%; height: 91px;\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"56\" height=\"56\" alt=\"\" style=\"float: right;\" /></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAFn3gKAOTk/hactSre1UeWaPBnWvS0Bfg/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><a href=\"exe-node:page-mq0ddayv-bx32iwdw1\" title=\"\"><img src=\"{{context_path}}/content/resources/INICIAR.jpeg\" width=\"275\" height=\"97\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></p>\n<p><img src=\"{{context_path}}/content/resources/111.jpeg\" width=\"776\" height=\"149\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRUEBA DIAGNOSTICA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRUEBA DIAGNOSTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRUEBA DIAGNOSTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+      <odeBlockId>block-mpv92zeb-w55vuoqdy</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+          <odeBlockId>block-mpv92zeb-w55vuoqdy</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zeb-67qh9fbjw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLiVR44q0/xZ9Gd5GhbOFhcKrHw5JXEg/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zeb-67qh9fbjw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLiVR44q0/xZ9Gd5GhbOFhcKrHw5JXEg/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+      <odeBlockId>block-1780321149818-6vl88r5rh</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+          <odeBlockId>block-1780321149818-6vl88r5rh</odeBlockId>
+          <odeIdeviceId>idevice-1780321149817-e764qsc7i</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://form.jotform.com/261418303075047" size="3" width="600" height="500" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+      <odeBlockId>block-1780322304773-ni43n1a4l</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayv-bx32iwdw1</odePageId>
+          <odeBlockId>block-1780322304773-ni43n1a4l</odeBlockId>
+          <odeIdeviceId>idevice-1780322304771-dvc88c3qi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>    <a href="../index.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" width="232" height="85" alt="" /></a>                                                                                                                                       <a href="menu.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" width="232" height="73" alt="" /></a></p>
+<p style="padding-left: 160px;">      <img src="{{context_path}}/content/resources/222.jpeg" width="792" height="141" alt="" style="float: left;" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780322304771-dvc88c3qi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>    <a href=\"exe-node:page-mq0ddayr-udl78q2nm\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" width=\"232\" height=\"85\" alt=\"\" /></a>                                                                                                                                       <a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" width=\"232\" height=\"73\" alt=\"\" /></a></p>\n<p style=\"padding-left: 160px;\">      <img src=\"{{context_path}}/content/resources/222.jpeg\" width=\"792\" height=\"141\" alt=\"\" style=\"float: left;\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddayy-wmkfs6gpq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>MENU</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MENU</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MENU</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddayy-wmkfs6gpq</odePageId>
+      <odeBlockId>block-mpv92zeb-p8lt0ogun</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayy-wmkfs6gpq</odePageId>
+          <odeBlockId>block-mpv92zeb-p8lt0ogun</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zeb-uaxyviqus</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<table border="1" style="width: 100%; height: 154px;">
+<tbody>
+<tr style="height: 123px;">
+<td style="width: 50%; height: 123px;">
+<p>                   </p>
+<p><br /></p>
+<p>                             <a href="introduccion.html"><img src="{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.20.55_AM.jpeg" alt="" width="250" height="116" /></a></p>
+<p>                            <span style="font-family: 'times new roman', times, serif;">  1. <em><strong>INTRODUCCIÓN A SKETCHUP                             </strong></em></span></p>
+<p><br /></p>
+</td>
+<td style="width: 50%; height: 123px;">
+<p>     </p>
+<p><br /></p>
+<p><br /></p>
+<p>                                     <a href="tematica-2.html"><img src="{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.09_AM.jpeg" alt="" width="231" height="115" /></a></p>
+<p>                                     <span style="font-family: 'times new roman', times, serif;"><strong><em>  2. </em></strong><strong><em>HERRAMIENTAS BÁSICAS</em></strong></span></p>
+<p><br /></p>
+<p><br /></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="width: 50%; height: 31px;">
+<p>             </p>
+<p><br /></p>
+<p>                             <a href="tematica-3.html"><img src="{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.21_AM.jpeg" alt="" width="247" height="109" /></a></p>
+<p>                                     <span style="font-family: 'times new roman', times, serif;"><strong><em>  3. MODELADO 3D</em></strong></span></p>
+<p><br /></p>
+</td>
+<td style="width: 50%; height: 31px;">
+<p>         </p>
+<p><br /></p>
+<p>                                       <a href="tematica-4.html"><img src="{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.37_AM.jpeg" alt="" width="233" height="105" /></a></p>
+<p>                                       <em><strong><span style="font-family: 'times new roman', times, serif;">    4. ESPACIOS INMERSIVOS</span></strong></em></p>
+<p><br /></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>                                                      <img src="{{context_path}}/content/resources/333.jpeg" alt="" width="915" height="159" /></p>
+<p>                    <a href="prueba-diagnostica.html"><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="228" height="83" /></a>                                                                       <a href="introduccion.html"><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="242" height="76" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zeb-uaxyviqus","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<table border=\"1\" style=\"width: 100%; height: 154px;\">\n<tbody>\n<tr style=\"height: 123px;\">\n<td style=\"width: 50%; height: 123px;\">\n<p>                   </p>\n<p><br /></p>\n<p>                             <a href=\"exe-node:page-mq0ddayz-n10is4chh\"><img src=\"{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.20.55_AM.jpeg\" alt=\"\" width=\"250\" height=\"116\" /></a></p>\n<p>                            <span style=\"font-family: 'times new roman', times, serif;\">  1. <em><strong>INTRODUCCIÓN A SKETCHUP                             </strong></em></span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50%; height: 123px;\">\n<p>     </p>\n<p><br /></p>\n<p><br /></p>\n<p>                                     <a href=\"exe-node:page-mq0ddaz8-z47q41sro\"><img src=\"{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.09_AM.jpeg\" alt=\"\" width=\"231\" height=\"115\" /></a></p>\n<p>                                     <span style=\"font-family: 'times new roman', times, serif;\"><strong><em>  2. </em></strong><strong><em>HERRAMIENTAS BÁSICAS</em></strong></span></p>\n<p><br /></p>\n<p><br /></p>\n</td>\n</tr>\n<tr style=\"height: 31px;\">\n<td style=\"width: 50%; height: 31px;\">\n<p>             </p>\n<p><br /></p>\n<p>                             <a href=\"exe-node:page-mq0ddaz9-5kk27trw0\"><img src=\"{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.21_AM.jpeg\" alt=\"\" width=\"247\" height=\"109\" /></a></p>\n<p>                                     <span style=\"font-family: 'times new roman', times, serif;\"><strong><em>  3. MODELADO 3D</em></strong></span></p>\n<p><br /></p>\n</td>\n<td style=\"width: 50%; height: 31px;\">\n<p>         </p>\n<p><br /></p>\n<p>                                       <a href=\"exe-node:page-mq0ddaza-akoa21nt8\"><img src=\"{{context_path}}/content/resources/WhatsApp_Image_2026-05-24_at_12.21.37_AM.jpeg\" alt=\"\" width=\"233\" height=\"105\" /></a></p>\n<p>                                       <em><strong><span style=\"font-family: 'times new roman', times, serif;\">    4. ESPACIOS INMERSIVOS</span></strong></em></p>\n<p><br /></p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>                                                      <img src=\"{{context_path}}/content/resources/333.jpeg\" alt=\"\" width=\"915\" height=\"159\" /></p>\n<p>                    <a href=\"exe-node:page-mq0ddayv-bx32iwdw1\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"228\" height=\"83\" /></a>                                                                       <a href=\"exe-node:page-mq0ddayz-n10is4chh\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"242\" height=\"76\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddayz-n10is4chh</odePageId>
+  <odeParentPageId>page-mq0ddayy-wmkfs6gpq</odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMATICA 1.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddayz-n10is4chh</odePageId>
+      <odeBlockId>block-1780508929128-w0k4vqaoe</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddayz-n10is4chh</odePageId>
+          <odeBlockId>block-1780508929128-w0k4vqaoe</odeBlockId>
+          <odeIdeviceId>idevice-1780508929127-mza9xebbn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div class="exe-fx exe-tabs">
+<h2>¿Qué Es SketchUp?</h2>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLibVGNfI/Zg_bt07yEuJeUhytnbSK2g/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<h2>Como Descargar SketchUp</h2>
+<p><video width="1696" height="954" controls="controls">
+<source src="{{context_path}}/content/resources/TUTORIAL_DE_DESCARGA.mp4" type="video/mp4" /></video></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780508929127-mza9xebbn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div class=\"exe-fx exe-tabs\">\n<h2>¿Qué Es SketchUp?</h2>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLibVGNfI/Zg_bt07yEuJeUhytnbSK2g/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<h2>Como Descargar SketchUp</h2>\n<p><video width=\"1696\" height=\"954\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/TUTORIAL_DE_DESCARGA.mp4\" type=\"video/mp4\" /></video></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mq0ddayz-n10is4chh</odePageId>
+          <odeBlockId>block-1780508929128-w0k4vqaoe</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-iu8hfccyy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>         <a href="arquitectura.html" title=""><img src="{{context_path}}/content/resources/ARQUITECTURAA.jpg" alt="" width="167" height="167" /></a>                      <a href="diseno.html" title=""><img src="{{context_path}}/content/resources/img6.png" alt="" width="176" height="99" /></a>                      <a href="espacios-inmersivos.html" title=""><img src="{{context_path}}/content/resources/ESPACIOS_INMERSIVOS.png" alt="" width="186" height="93" /></a>                      <a href="quiz.html" title=""><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 132409.png" width="156" height="100" alt="" /></a></p>
+<p>        <a href="arquitectura.html" title=""><img src="{{context_path}}/content/resources/ARQUI.jpeg" alt="" width="174" height="32" /></a><span style="font-family: 'times new roman', times, serif;"><strong><em>                       <a href="diseno.html" title=""><img src="{{context_path}}/content/resources/DISE.jpeg" alt="" width="182" height="32" /></a></em></strong></span><strong style="font-family: 'times new roman', times, serif;"><em>                     <a href="espacios-inmersivos.html" title=""><img src="{{context_path}}/content/resources/ESPA.jpeg" alt="" width="203" height="37" /></a>                   <a href="quiz.html" title=""><img src="{{context_path}}/content/resources/ChatGPT Image 3 jun 2026, 13_28_55_1.png" width="185" height="34" alt="" /></a></em></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-iu8hfccyy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>         <a href=\"exe-node:page-mq0ddaz2-puisqqt5i\" title=\"\"><img src=\"{{context_path}}/content/resources/ARQUITECTURAA.jpg\" alt=\"\" width=\"167\" height=\"167\" /></a>                      <a href=\"exe-node:page-mq0ddaz3-mnroqx1iu\" title=\"\"><img src=\"{{context_path}}/content/resources/img6.png\" alt=\"\" width=\"176\" height=\"99\" /></a>                      <a href=\"exe-node:page-mq0ddaz5-l5ez3hdiy\" title=\"\"><img src=\"{{context_path}}/content/resources/ESPACIOS_INMERSIVOS.png\" alt=\"\" width=\"186\" height=\"93\" /></a>                      <a href=\"exe-node:page-mq0ddaz7-h0hseirmm\" title=\"\"><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 132409.png\" width=\"156\" height=\"100\" alt=\"\" /></a></p>\n<p>        <a href=\"exe-node:page-mq0ddaz2-puisqqt5i\" title=\"\"><img src=\"{{context_path}}/content/resources/ARQUI.jpeg\" alt=\"\" width=\"174\" height=\"32\" /></a><span style=\"font-family: 'times new roman', times, serif;\"><strong><em>                       <a href=\"exe-node:page-mq0ddaz3-mnroqx1iu\" title=\"\"><img src=\"{{context_path}}/content/resources/DISE.jpeg\" alt=\"\" width=\"182\" height=\"32\" /></a></em></strong></span><strong style=\"font-family: 'times new roman', times, serif;\"><em>                     <a href=\"exe-node:page-mq0ddaz5-l5ez3hdiy\" title=\"\"><img src=\"{{context_path}}/content/resources/ESPA.jpeg\" alt=\"\" width=\"203\" height=\"37\" /></a>                   <a href=\"exe-node:page-mq0ddaz7-h0hseirmm\" title=\"\"><img src=\"{{context_path}}/content/resources/ChatGPT Image 3 jun 2026, 13_28_55_1.png\" width=\"185\" height=\"34\" alt=\"\" /></a></em></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mq0ddayz-n10is4chh</odePageId>
+          <odeBlockId>block-1780508929128-w0k4vqaoe</odeBlockId>
+          <odeIdeviceId>idevice-1780512316244-7cfx1gojb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>                                                                    <img src="{{context_path}}/content/resources/444.jpeg" alt="" width="915" height="161" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>           <a href="menu.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="283" height="103" /></a>                                                                                       <a href="arquitectura.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="312" height="98" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780512316244-7cfx1gojb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>                                                                    <img src=\"{{context_path}}/content/resources/444.jpeg\" alt=\"\" width=\"915\" height=\"161\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>           <a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"283\" height=\"103\" /></a>                                                                                       <a href=\"exe-node:page-mq0ddaz2-puisqqt5i\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"312\" height=\"98\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz2-puisqqt5i</odePageId>
+  <odeParentPageId>page-mq0ddayz-n10is4chh</odeParentPageId>
+  <pageName>Arquitectura</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Arquitectura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Arquitectura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz2-puisqqt5i</odePageId>
+      <odeBlockId>block-mpv92zec-49datrvuw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz2-puisqqt5i</odePageId>
+          <odeBlockId>block-mpv92zec-49datrvuw</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-tkq92q04o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLi4kQPoY/bWyBKrlcQ1uKowADLMeyxA/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p style="padding-left: 40px;"><img src="{{context_path}}/content/resources/555.jpeg" alt="" width="915" height="154" style="float: left;" /></p>
+<p><br /></p>
+<p style="padding-left: 80px;">                <a href="introduccion.html"> <img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="308" height="112" /></a>                                                                                <a href="diseno.html"><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="310" height="97" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-tkq92q04o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLi4kQPoY/bWyBKrlcQ1uKowADLMeyxA/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p style=\"padding-left: 40px;\"><img src=\"{{context_path}}/content/resources/555.jpeg\" alt=\"\" width=\"915\" height=\"154\" style=\"float: left;\" /></p>\n<p><br /></p>\n<p style=\"padding-left: 80px;\">                <a href=\"exe-node:page-mq0ddayz-n10is4chh\"> <img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"308\" height=\"112\" /></a>                                                                                <a href=\"exe-node:page-mq0ddaz3-mnroqx1iu\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"310\" height=\"97\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz3-mnroqx1iu</odePageId>
+  <odeParentPageId>page-mq0ddayz-n10is4chh</odeParentPageId>
+  <pageName>Diseño</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diseño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diseño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz3-mnroqx1iu</odePageId>
+      <odeBlockId>block-mpv92zec-xsfiyll2v</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz3-mnroqx1iu</odePageId>
+          <odeBlockId>block-mpv92zec-xsfiyll2v</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-cdpbk8e86</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></span></span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLi9M-3YU/fBJhNWDZgOZHa3rdqJ5fpQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p>         <img src="{{context_path}}/content/resources/666.jpeg" alt="" width="917" height="170" /></p>
+<p>                  <a href="arquitectura.html"><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="308" height="112" /></a>                                                                          <a href="espacios-inmersivos.html"><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="310" height="97" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-cdpbk8e86","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></span></span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLi9M-3YU/fBJhNWDZgOZHa3rdqJ5fpQ/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p>         <img src=\"{{context_path}}/content/resources/666.jpeg\" alt=\"\" width=\"917\" height=\"170\" /></p>\n<p>                  <a href=\"exe-node:page-mq0ddaz2-puisqqt5i\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"308\" height=\"112\" /></a>                                                                          <a href=\"exe-node:page-mq0ddaz5-l5ez3hdiy\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"310\" height=\"97\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz5-l5ez3hdiy</odePageId>
+  <odeParentPageId>page-mq0ddayz-n10is4chh</odeParentPageId>
+  <pageName>Espacios Inmersivos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Espacios Inmersivos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Espacios Inmersivos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz5-l5ez3hdiy</odePageId>
+      <odeBlockId>block-mpv92zec-17jilft5t</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz5-l5ez3hdiy</odePageId>
+          <odeBlockId>block-mpv92zec-17jilft5t</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-2cgud6evm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLqANjHag/HIL0x9F6GFe5saZCQbPPMQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><img src="{{context_path}}/content/resources/777.jpeg" alt="" width="914" height="183" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><a href="diseno.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="308" height="112" /></a>                                                                                                          <a href="quiz.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="297" height="93" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-2cgud6evm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLqANjHag/HIL0x9F6GFe5saZCQbPPMQ/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><img src=\"{{context_path}}/content/resources/777.jpeg\" alt=\"\" width=\"914\" height=\"183\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><a href=\"exe-node:page-mq0ddaz3-mnroqx1iu\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"308\" height=\"112\" /></a>                                                                                                          <a href=\"exe-node:page-mq0ddaz7-h0hseirmm\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"297\" height=\"93\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz7-h0hseirmm</odePageId>
+  <odeParentPageId>page-mq0ddayz-n10is4chh</odeParentPageId>
+  <pageName>Quiz</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Quiz</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Quiz</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz7-h0hseirmm</odePageId>
+      <odeBlockId>block-1780510714105-j5ca631eq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz7-h0hseirmm</odePageId>
+          <odeBlockId>block-1780510714105-j5ca631eq</odeBlockId>
+          <odeIdeviceId>idevice-1780510714103-u9jbrho81</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="width: 100%; display: flex; flex-direction: column; gap: 8px; min-height: 635px;"><iframe style="flex: 1;" src="https://wayground.com/embed/quiz/6a07b0681606a54062e02493" title=" - Wayground" frameborder="0" allowfullscreen="allowfullscreen"></iframe><br /></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780510714103-u9jbrho81","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"width: 100%; display: flex; flex-direction: column; gap: 8px; min-height: 635px;\"><iframe style=\"flex: 1;\" src=\"https://wayground.com/embed/quiz/6a07b0681606a54062e02493\" title=\" - Wayground\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe><br /></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mq0ddaz7-h0hseirmm</odePageId>
+          <odeBlockId>block-1780510714105-j5ca631eq</odeBlockId>
+          <odeIdeviceId>idevice-1780622213061-bjawouh8c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/ChatGPT Image 4 jun 2026, 21_34_04.png" width="813" height="117" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><a href="espacios-inmersivos.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" width="300" height="179" alt="" /></a>                                                                                                            <a href="herramientas-basicas.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" width="300" height="163" alt="" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780622213061-bjawouh8c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 4 jun 2026, 21_34_04.png\" width=\"813\" height=\"117\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><a href=\"exe-node:page-mq0ddaz5-l5ez3hdiy\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" width=\"300\" height=\"179\" alt=\"\" /></a>                                                                                                            <a href=\"exe-node:page-mq0ddaz8-z47q41sro\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" width=\"300\" height=\"163\" alt=\"\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz8-z47q41sro</odePageId>
+  <odeParentPageId>page-mq0ddayy-wmkfs6gpq</odeParentPageId>
+  <pageName>Herramientas Basicas</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas Basicas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMATICA 2.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas Basicas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz8-z47q41sro</odePageId>
+      <odeBlockId>block-mpv92zec-u5t7qk3ip</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz8-z47q41sro</odePageId>
+          <odeBlockId>block-mpv92zec-u5t7qk3ip</odeBlockId>
+          <odeIdeviceId>idevice-1780624074577-m2kb7ejxa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<p><video width="1200" height="315" controls="controls">
+<source src="{{context_path}}/content/resources/Herramientas Basicas.mp4" type="video/mp4" /></video></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780624074577-m2kb7ejxa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<p><video width=\"1200\" height=\"315\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Herramientas Basicas.mp4\" type=\"video/mp4\" /></video></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mq0ddaz8-z47q41sro</odePageId>
+          <odeBlockId>block-mpv92zec-u5t7qk3ip</odeBlockId>
+          <odeIdeviceId>idevice-1780624767257-ekbs9sgj7</odeIdeviceId>
+          <odeIdeviceTypeName>magnifier</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-magnifier-container">
+  
+    <div class="MNF-MainContainer" id="mnfPMainContainer-idevice-1780624767257-ekbs9sgj7" style="display:flex; flex-direction:column; align-items:flex-start;">
+        <div class="MNF-instructions" style="flex:1; text-align:left; margin:0 0 1rem;">
+            <p><span style="font-size: 18pt;">Presionar <img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-04 211122.png" width="35" height="28" alt="" /></span></p>
+        </div>
+        <div id="mnfPNotImage-idevice-1780624767257-ekbs9sgj7" style="display:none"><p>Imagen no disponible.</p></div>
+        <div class="MNF-image-wrapper" id="image-wrapper-idevice-1780624767257-ekbs9sgj7" style="flex-shrink:0;">
+            <a href="#" class="MNF-FullLinkImage" title="Pantalla completa" aria-label="Pantalla completa">
+                <div class="MNF-FullImage MNF-Activo" aria-hidden="true"></div>
+                <span class="sr-av">Pantalla completa</span>
+            </a>
+            <div class="ImageMagnifierIdevice">
+                <div class="image-thumbnail" id="image-thumbnail-idevice-1780624767257-ekbs9sgj7">
+                    <div style="position: relative; display: block; width:1000; height: auto; margin-bottom: 50px;">
+                        <img id="magnifier-idevice-1780624767257-ekbs9sgj7"
+                             src="{{context_path}}/content/resources/Guia_de_aprendizaje_herramientas_basicas.png"
+                             data-magnifysrc="{{context_path}}/content/resources/Guia_de_aprendizaje_herramientas_basicas.png"
+                             alt="Precionar el cuadro"
+                             width="1000"
+                             data-size="2"
+                             data-zoom="200">
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1780624767257-ekbs9sgj7","typeGame":"magnifier","textTextarea":"<p><span style=\"font-size: 18pt;\">Presionar <img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-04 211122.png\" width=\"35\" height=\"28\" alt=\"\" /></span></p>","isDefaultImage":"0","imageResource":"{{context_path}}/content/resources/Guia_de_aprendizaje_herramientas_basicas.png","defaultImage":"./files/perm/idevices/base/magnifier/edition/hood.jpg","height":"","width":"1000","align":"none","initialZSize":"200","maxZSize":600,"glassSize":"2","author":"","alt":"Precionar el cuadro","msgs":{"msgFullScreen":"Pantalla completa","msgNotImage":"Imagen no disponible.","msgAuthor":"Autoría","msgAlt":"Texto alternativo","msgNoSuportBrowser":"Su navegador no es compatible con esta herramienta."},"ideviceId":"idevice-1780624767257-ekbs9sgj7"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mq0ddaz8-z47q41sro</odePageId>
+          <odeBlockId>block-mpv92zec-u5t7qk3ip</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-9a9c7w6nu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/888.jpeg" alt="" width="915" height="151" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>      <a href="quiz.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="313" height="114" /></a>                                                                                                <a href="modelado-3d.html"><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="313" height="98" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-9a9c7w6nu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/888.jpeg\" alt=\"\" width=\"915\" height=\"151\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>      <a href=\"exe-node:page-mq0ddaz7-h0hseirmm\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"313\" height=\"114\" /></a>                                                                                                <a href=\"exe-node:page-mq0ddaz9-5kk27trw0\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"313\" height=\"98\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaz9-5kk27trw0</odePageId>
+  <odeParentPageId>page-mq0ddayy-wmkfs6gpq</odeParentPageId>
+  <pageName>Modelado 3D</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Modelado 3D</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMATICA 3.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Modelado 3D</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaz9-5kk27trw0</odePageId>
+      <odeBlockId>block-mpv92zec-pfoxn9f6g</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaz9-5kk27trw0</odePageId>
+          <odeBlockId>block-mpv92zec-pfoxn9f6g</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-hfwew6pm2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div class="exe-fx exe-tabs">
+<h2><br />Video Modelado 3D</h2>
+<p style="text-align: center;"><br /><video width="1300" height="465" controls="controls">
+<source src="{{context_path}}/content/resources/Modelado_3D.mp4" /></video></p>
+<h2>Pràctica</h2>
+<p><img src="{{context_path}}/content/resources/GUIA_PRACTICA_MODELADO_3D.png" alt="" width="1200" height="674" style="background-color: #ffffff; display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/999.jpeg" alt="" width="913" height="158" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><a href="herramientas-basicas.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" width="313" height="179" alt="" /></a>                                                                                                      <a href="puertas-ventanas-habitacion.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" width="313" height="163" alt="" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-hfwew6pm2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div class=\"exe-fx exe-tabs\">\n<h2><br />Video Modelado 3D</h2>\n<p style=\"text-align: center;\"><br /><video width=\"1300\" height=\"465\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Modelado_3D.mp4\" /></video></p>\n<h2>Pràctica</h2>\n<p><img src=\"{{context_path}}/content/resources/GUIA_PRACTICA_MODELADO_3D.png\" alt=\"\" width=\"1200\" height=\"674\" style=\"background-color: #ffffff; display: block; margin-left: auto; margin-right: auto;\" /></p>\n</div>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/999.jpeg\" alt=\"\" width=\"913\" height=\"158\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><a href=\"exe-node:page-mq0ddaz8-z47q41sro\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" width=\"313\" height=\"179\" alt=\"\" /></a>                                                                                                      <a href=\"exe-node:page-mq0ddaza-akoa21nt8\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" width=\"313\" height=\"163\" alt=\"\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddaza-akoa21nt8</odePageId>
+  <odeParentPageId>page-mq0ddayy-wmkfs6gpq</odeParentPageId>
+  <pageName>Puertas, Ventanas, Habitacion</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Puertas, Ventanas, Habitacion</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMATICA 4.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Puertas, Ventanas, Habitacion</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddaza-akoa21nt8</odePageId>
+      <odeBlockId>block-mpv92zec-mgu1kslv0</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddaza-akoa21nt8</odePageId>
+          <odeBlockId>block-mpv92zec-mgu1kslv0</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-wusb6vyrj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;">
+<p><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></p>
+</td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div class="exe-fx exe-tabs">
+<h2>Puertas Y Ventanas</h2>
+<p><video width="1200" height="315" controls="controls">
+<source src="{{context_path}}/content/resources/VIDEO_PUERTAS_Y_VENTANAS.mp4" type="video/mp4" /></video><br /></p>
+<h2>Habitación</h2>
+<p><video width="1200" height="315" controls="controls">
+<source src="{{context_path}}/content/resources/Creacion_de_habitaciones_y_muebles.mp4" type="video/mp4" /></video></p>
+</div>
+<p></p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/10.jpeg" alt="" width="917" height="154" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><a href="modelado-3d.html"><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="313" height="114" /></a>                                                                                                <a href="quizz-interactivo-y-proyecto-final.html"><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" alt="" width="313" height="98" /></a></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-wusb6vyrj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\">\n<p><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></p>\n</td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div class=\"exe-fx exe-tabs\">\n<h2>Puertas Y Ventanas</h2>\n<p><video width=\"1200\" height=\"315\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/VIDEO_PUERTAS_Y_VENTANAS.mp4\" type=\"video/mp4\" /></video><br /></p>\n<h2>Habitación</h2>\n<p><video width=\"1200\" height=\"315\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Creacion_de_habitaciones_y_muebles.mp4\" type=\"video/mp4\" /></video></p>\n</div>\n<p></p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/10.jpeg\" alt=\"\" width=\"917\" height=\"154\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><a href=\"exe-node:page-mq0ddaz9-5kk27trw0\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"313\" height=\"114\" /></a>                                                                                                <a href=\"exe-node:page-mq0ddazb-jc2yly6ls\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" alt=\"\" width=\"313\" height=\"98\" /></a></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddazb-jc2yly6ls</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>QUIZZ INTERACTIVO Y PROYECTO FINAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>QUIZZ INTERACTIVO Y PROYECTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>QUIZZ INTERACTIVO Y PROYECTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddazb-jc2yly6ls</odePageId>
+      <odeBlockId>block-mpv92zec-dkbab2pvt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddazb-jc2yly6ls</odePageId>
+          <odeBlockId>block-mpv92zec-dkbab2pvt</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-oxa84dp5z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 99.9911%;">
+<tbody>
+<tr>
+<td style="width: 25.0022%; text-align: center;"><a href="../index.html" style="color: #0a58ca; --bs-link-color-rgb: 10,88,202;"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="66" height="66" style="display: block; margin-left: auto; margin-right: auto;" /></a></td>
+<td style="width: 57.4783%; text-align: center;">
+<p>SKETCHUP - ESPACIOS INMERSIVOS                 </p>
+</td>
+<td style="width: 17.5282%;"><a href="menu.html" target="_blank" rel="noopener" style="color: #0a58ca; --bs-link-color-rgb: 10,88,202;"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="display: block; margin-left: auto; margin-right: auto;" /></a></td>
+</tr>
+</tbody>
+</table>
+<p><a href="../index.html"></a><br /></p>
+<div class="exe-fx exe-tabs">
+<h2>Guía Proyecto Final</h2>
+<p style="text-align: center;"><em style="font-weight: bolder;"><span style="font-family: 'times new roman', times, serif;"><img src="{{context_path}}/content/resources/PROYECTO_FINAL.jpeg" alt="" width="1000" height="628" /></span></em></p>
+<h2>Quiz</h2>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="Quiz Final SketchUp" frameborder="0" src="https://view.genially.com/6a167b71358e160d38f7ac7c" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all"></iframe></div>
+</div>
+</div>
+<p><img src="{{context_path}}/content/resources/11.jpeg" width="766" height="130" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><a href="puertas-ventanas-habitacion.html" title=""><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" width="312" height="179" alt="" /></a>                                                                                                      <a href="recomendaciones-avatar.html" title=""><img src="{{context_path}}/content/resources/SIGUIENTE.jpeg" width="313" height="163" alt="" /></a><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-oxa84dp5z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 99.9911%;\">\n<tbody>\n<tr>\n<td style=\"width: 25.0022%; text-align: center;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\" style=\"color: #0a58ca; --bs-link-color-rgb: 10,88,202;\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"66\" height=\"66\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></td>\n<td style=\"width: 57.4783%; text-align: center;\">\n<p>SKETCHUP - ESPACIOS INMERSIVOS                 </p>\n</td>\n<td style=\"width: 17.5282%;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\" style=\"color: #0a58ca; --bs-link-color-rgb: 10,88,202;\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<p><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"></a><br /></p>\n<div class=\"exe-fx exe-tabs\">\n<h2>Guía Proyecto Final</h2>\n<p style=\"text-align: center;\"><em style=\"font-weight: bolder;\"><span style=\"font-family: 'times new roman', times, serif;\"><img src=\"{{context_path}}/content/resources/PROYECTO_FINAL.jpeg\" alt=\"\" width=\"1000\" height=\"628\" /></span></em></p>\n<h2>Quiz</h2>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"Quiz Final SketchUp\" frameborder=\"0\" src=\"https://view.genially.com/6a167b71358e160d38f7ac7c\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\"></iframe></div>\n</div>\n</div>\n<p><img src=\"{{context_path}}/content/resources/11.jpeg\" width=\"766\" height=\"130\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><a href=\"exe-node:page-mq0ddaza-akoa21nt8\" title=\"\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" width=\"312\" height=\"179\" alt=\"\" /></a>                                                                                                      <a href=\"exe-node:page-mq0ddazc-j03bicb2s\" title=\"\"><img src=\"{{context_path}}/content/resources/SIGUIENTE.jpeg\" width=\"313\" height=\"163\" alt=\"\" /></a><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq0ddazc-j03bicb2s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECOMENDACIONES AVATAR</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECOMENDACIONES AVATAR</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECOMENDACIONES AVATAR</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq0ddazc-j03bicb2s</odePageId>
+      <odeBlockId>block-mpv92zec-hmov4umim</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq0ddazc-j03bicb2s</odePageId>
+          <odeBlockId>block-mpv92zec-hmov4umim</odeBlockId>
+          <odeIdeviceId>idevice-mpv92zec-9rb7bv2rp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 10px;">
+<tbody>
+<tr style="height: 10px;">
+<td style="width: 16.7329%; height: 10px;"><a href="../index.html"><img src="{{context_path}}/content/resources/ICONO_CASA.jpg" alt="" width="53" height="53" /></a></td>
+<td style="width: 64.9436%; height: 10px; text-align: center;"><em><strong><span style="font-family: 'times new roman', times, serif;">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>
+<td style="width: 18.3234%; height: 10px;"><a href="menu.html" target="_blank" rel="noopener"><img src="{{context_path}}/content/resources/MENU_ICONO.png" width="54" height="54" style="float: right;" /></a></td>
+</tr>
+</tbody>
+</table>
+<div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHLqnoNCzw/e9NH1Ye03KlGzCCQaw2KBQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p><img src="{{context_path}}/content/resources/12.jpeg" alt="" width="914" height="183" style="display: block; margin-left: auto; margin-right: auto;" />                                                                          <a href="quizz-interactivo-y-proyecto-final.html"><img src="{{context_path}}/content/resources/ANTERIOR.jpeg" alt="" width="313" height="114" style="float: left;" /></a>       <a href="../index.html"><img src="{{context_path}}/content/resources/REPE.jpeg" alt="" width="313" height="216" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mpv92zec-9rb7bv2rp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 10px;\">\n<tbody>\n<tr style=\"height: 10px;\">\n<td style=\"width: 16.7329%; height: 10px;\"><a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/ICONO_CASA.jpg\" alt=\"\" width=\"53\" height=\"53\" /></a></td>\n<td style=\"width: 64.9436%; height: 10px; text-align: center;\"><em><strong><span style=\"font-family: 'times new roman', times, serif;\">SKETCHUP - ESPACIOS INMERSIVOS                 </span></strong></em></td>\n<td style=\"width: 18.3234%; height: 10px;\"><a href=\"exe-node:page-mq0ddayy-wmkfs6gpq\" target=\"_blank\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/MENU_ICONO.png\" width=\"54\" height=\"54\" style=\"float: right;\" /></a></td>\n</tr>\n</tbody>\n</table>\n<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHLqnoNCzw/e9NH1Ye03KlGzCCQaw2KBQ/watch?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p><img src=\"{{context_path}}/content/resources/12.jpeg\" alt=\"\" width=\"914\" height=\"183\" style=\"display: block; margin-left: auto; margin-right: auto;\" />                                                                          <a href=\"exe-node:page-mq0ddazb-jc2yly6ls\"><img src=\"{{context_path}}/content/resources/ANTERIOR.jpeg\" alt=\"\" width=\"313\" height=\"114\" style=\"float: left;\" /></a>       <a href=\"exe-node:page-mq0ddayr-udl78q2nm\"><img src=\"{{context_path}}/content/resources/REPE.jpeg\" alt=\"\" width=\"313\" height=\"216\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
